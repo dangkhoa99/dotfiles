@@ -29,7 +29,7 @@ if ! $is_nvim_available; then
 else
   echo "NVIM is installed | Start configuring..."
   rm -rf "$HOME/.config/nvim"
-  ln -s "$BASE_FOLDER/confs/nvim" "$HOME/.config/nvim"
+  ln -s "$BASE_FOLDER/confs/neovim" "$HOME/.config/nvim"
 fi
 
 # ------------------------------------------------------------------

@@ -97,6 +97,8 @@ bindings = [
 
   # Toggle vi mode for keyboard-driven navigation
   { key = "V", mods = "Alt|Shift", action = "ToggleViMode" },
+
+  { key = "Return", mods = "Shift", chars = "\u001B\r" },
 ]
 
 # -----------------------------------------------------------------------------

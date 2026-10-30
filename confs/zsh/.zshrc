@@ -160,3 +160,6 @@ fi
 
 # opencode
 export PATH=/home/khoanguyen/.opencode/bin:$PATH
+
+# secrets (not tracked in git)
+[ -f ~/.zshrc.secrets ] && source ~/.zshrc.secrets
