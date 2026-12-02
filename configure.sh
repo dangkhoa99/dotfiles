@@ -15,9 +15,10 @@ rm -rf "$HOME/.tmux.conf"
 ln -s "$BASE_FOLDER/confs/tmux/.tmux.conf" "$HOME/.tmux.conf"
 
 # ------------------------------------------------------------------
-echo "Configuring STARSHIP..."
-rm -rf "$HOME/.config/starship.toml"
-ln -s "$BASE_FOLDER/confs/starship/starship.toml" "$HOME/.config/starship.toml"
+echo "Configuring ZSH THEME (devglow)..."
+mkdir -p "$HOME/.oh-my-zsh/custom/themes"
+rm -rf "$HOME/.oh-my-zsh/custom/themes/devglow.zsh-theme"
+ln -s "$BASE_FOLDER/confs/zsh/themes/devglow.zsh-theme" "$HOME/.oh-my-zsh/custom/themes/devglow.zsh-theme"
 
 # ------------------------------------------------------------------
 echo "Configuring NVIM..."
